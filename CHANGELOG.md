@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v1.7.2 (2026-12-22)
+
+### Bug Fixes
+
+- **deps**: Anyio and certifi to their CVE-fixed releases
+  ([`feaab14`](https://github.com/celine-eu/flexibility-api/commit/feaab14f2aa29a22e864a94b0ec22a382bd285b9))
+
+
 ## v1.7.1 (2026-11-06)
 
 ### Bug Fixes
